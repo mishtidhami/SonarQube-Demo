@@ -1,0 +1,22 @@
+server:
+  port: 8082
+
+
+spring:
+  application:
+    name: HOTELSERVICE  # ADD THIS
+  datasource:
+    url: jdbc:mysql://localhost:3306/microservices_hotel
+    username: root
+    password: Sahil@@2005
+    driver-class-name: com.mysql.jdbc.Driver
+
+
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+  config:
+    import: optional:configserver:http://localhost:8085
